@@ -23,18 +23,22 @@
     <td valign="top">
       <h3>แมวดำตัดเพลงมาเย้ย (GLee Cut)</h3>
       <p>
-        โปรแกรมตัดต่อ แต่งเสียง และแปลงไฟล์เสียงบน Windows 3 ธีมมาตรฐาน (ขาว · ดำ · สีรุ่ง) ใช้งานได้ครบแบบไม่ต้องต่อเน็ต ไฟล์เสียงอยู่ในเครื่องคุณ 100%<br />
-        <em>Offline-first Windows audio editor, effects suite, and batch converter with 3 clean themes (White · Black · Candy). Your audio files stay 100% on your PC.</em>
+        โปรแกรมตัดต่อ แต่งเสียง และแปลงไฟล์เสียงบน Windows 3 ธีมมาตรฐาน (ขาว · ดำ · สีรุ่ง) ริบบอนไล่สี 10 หมวด เชื่อมส่งเสียงไป-กลับกับแมวดำตัดคลิปมาเย้ย (GLee Clip) อัปเดตในโปรแกรมได้ ใช้งานได้ครบแบบไม่ต้องต่อเน็ต ไฟล์เสียงอยู่ในเครื่องคุณ 100%<br />
+        <em>Offline-first Windows audio editor, effects suite, and batch converter with 3 clean themes (White · Black · Candy), 10-category gradient ribbon, GLee Clip roundtrip interop, and built-in auto-updates. Your audio files stay 100% on your PC.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/cut-v1.2.7/GLee-Cut-1.2.7-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดเพลงมาเย้ย โปรแกรม 1.2.7 · Download GLee Cut 1.2.7" height="28" align="absmiddle" /></a>
-        &nbsp;<strong>โปรแกรม 1.2.7</strong>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/cut-v1.2.8/GLee-Cut-1.2.8-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดเพลงมาเย้ย โปรแกรม 1.2.8 · Download GLee Cut 1.2.8" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.2.8</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
-        &nbsp;·&nbsp;<code>6.32 MB</code>
+        &nbsp;·&nbsp;<code>6.45 MB</code>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/tag/cut-v1.2.7">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>ce840773f34df0d008967ecc6de396a627f4c44d9ef8204bd2bce744d140bb33</code>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/cut-v1.2.8">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>28acb49375c4bf7edb490e7620478a67525b1713f7e63883257e2e29bef9710d</code>
+      </p>
+      <p>
+        ผู้ที่ลงรุ่นก่อน 1.2.8 ให้โหลดลงทับ 1 ครั้ง ต่อจากนั้นอัปเดตในโปรแกรมได้<br />
+        <em>Users on versions earlier than 1.2.8: download and install once to enable in-app auto-updates.</em>
       </p>
       <details open>
         <summary><strong>ภาพหน้าจอ · Screenshots (3 ธีม: ขาว · ดำ · สีรุ่ง)</strong></summary>
