@@ -158,6 +158,37 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="104" align="center" valign="top">
+      <img src="images/icon-glee-clip.png" alt="แมวดำตัดคลิปมาเย้ย (GLee Clip)" width="76" height="76" />
+    </td>
+    <td valign="top">
+      <h3>แมวดำตัดคลิปมาเย้ย (GLee Clip)</h3>
+      <p>
+        โปรแกรมตัดต่อวิดีโอหลายเลเยอร์บน Windows ทำงานในเครื่องเป็นหลัก เรนเดอร์พรีวิวการ์ดจอ DirectX 12 ลื่น 60 FPS รองรับลากยืด-หดหลายคลิปพร้อมกัน สติกเกอร์เส้นคลื่นเสียงเต้นตามจังหวะเพลงจริง (รวมแถบชื่อเพลง 4 ขีดและวงกลมสเปกตรัมรอบปกปรับสีแสงสะท้อนได้) เอฟเฟกต์ ฟิลเตอร์ การเปลี่ยนฉาก ซับไตเติล .SRT/.ASS/.LRC ส่งออก MP4/MOV/GIF รองรับคลิปยาวไม่กินแรม เชื่อมต่อส่งเสียงไป-กลับกับ GLee Cut และอัปเดตในโปรแกรมได้อัตโนมัติ<br />
+        <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, multi-select batch trim, audio-reactive spectrum stickers (4-bar Now Playing and customizable orbiting cover ring), effects, filters, transitions, .SRT/.ASS/.LRC subtitles, O(1)-RAM long-form MP4/MOV/GIF export, GLee Cut audio roundtrip, and built-in auto-updates.</em>
+      </p>
+      <p>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/clip-v1.2.12/GLee-Clip-1.2.12-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดคลิปมาเย้ย โปรแกรม 1.2.12 · Download GLee Clip 1.2.12" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.2.12</strong>
+        &nbsp;<code>Windows 10 / 11 (64-bit)</code>
+        &nbsp;·&nbsp;<code>149.65 MB</code>
+      </p>
+      <p>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/clip-v1.2.12">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>143c92758db1bc9ed65ed43da500bbdc002dbcb54cd3799434cc56f04c088c13</code>
+      </p>
+      <p>
+        ติดตั้งรุ่น 1.2.12 ครั้งเดียว ต่อจากนั้นสามารถกดอัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256)<br />
+        <em>Install version 1.2.12 once to receive future updates directly inside the app (Ed25519 + SHA-256 verified).</em>
+      </p>
+      <details open>
+        <summary><strong>ภาพหน้าจอ · Screenshot</strong></summary>
+        <br />
+        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก แมวดำตัดคลิปมาเย้ย (GLee Clip) โปรแกรม 1.2.12" width="680" />
+      </details>
+    </td>
+  </tr>
 </table>
 
 > **หมายเหตุ / Note:** โปรแกรมที่มีปุ่มดาวน์โหลดพร้อมใช้งานแล้วในหน้า [Releases](https://github.com/G-Lee21/glee-download/releases) · โปรแกรมที่ขึ้นป้าย "เร็วๆ นี้" กำลังทยอยเผยแพร่ · Apps with a Download button are available now on [Releases](https://github.com/G-Lee21/glee-download/releases); others are coming soon.
@@ -169,7 +200,7 @@
 | รายการ · Item | รายละเอียด · Details |
 |---|---|
 | **ระบบปฏิบัติการ / OS** | Windows 10 หรือ Windows 11 รุ่น 64-bit (`x86_64`) |
-| **ส่วนเสริมที่จำเป็น / Runtime** | GLee Cut และ GLee Play ใช้ **Microsoft Edge WebView2** (มีมาพร้อม Windows 11 อยู่แล้ว และตัวติดตั้งจะช่วยติดตั้งให้อัตโนมัติหากเครื่องยังไม่มี) · *GLee Cut & GLee Play use Microsoft Edge WebView2 (pre-installed on Windows 11; automatically handled by the installer if missing).* |
+| **ส่วนเสริมที่จำเป็น / Runtime** | GLee Cut, GLee Play และ GLee Clip ใช้ **Microsoft Edge WebView2** (มีมาพร้อม Windows 11 อยู่แล้ว และตัวติดตั้งจะช่วยติดตั้งให้อัตโนมัติหากเครื่องยังไม่มี) · *GLee Cut, GLee Play & GLee Clip use Microsoft Edge WebView2 (pre-installed on Windows 11; automatically handled by the installer if missing).* |
 | **การใช้งานออฟไลน์ / Offline** | ใช้งานฟีเจอร์หลักในเครื่องได้โดยไม่ต้องต่ออินเทอร์เน็ตและไม่ต้องล็อกอิน · *Core features work offline without signing in.* |
 
 ---

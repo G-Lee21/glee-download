@@ -65,12 +65,21 @@
   - **ไม่ส่งเด็ดขาด:** ลิงก์ (URL), ชื่อไฟล์, เส้นทางไฟล์, คุกกี้ หรือข้อมูลส่วนตัวใด ๆ
 - **การเช็กรุ่นใหม่:** แอปเช็กรุ่นใหม่จาก GitHub วันละครั้ง ไม่ส่งข้อมูลของคุณ ปิดได้ในตั้งค่า
 
+### 5. แมวดำตัดคลิปมาเย้ย (GLee Clip)
+- **สิ่งที่อยู่ในเครื่องเท่านั้น:** ไฟล์วิดีโอ รูปภาพ เสียง ซับไตเติล โปรเจกต์ตัดต่อ การถอดเสียงไมค์ออฟไลน์ (`whisper.cpp`) และบันทึกข้อผิดพลาดในเครื่อง (กรองข้อมูลส่วนตัวออกอัตโนมัติ)
+- **ตัวนับคนใช้ (Google Analytics 4 Measurement Protocol):**
+  - สวิตช์ **"ช่วยปรับปรุงแอป"** ปิดไว้เป็นค่าเริ่มต้น (ถาม 1 ครั้งตอนเปิดครั้งแรก)
+  - เมื่อปิดอยู่ แอปจะไม่ส่งข้อมูลสถิติใด ๆ ออกอินเทอร์เน็ต · เมื่อเปิด จะส่งเฉพาะสถิติแบบไม่ระบุตัวตน (การเปิดแอป ระยะเวลา รุ่นแอป รุ่น Windows และตัวนับฟีเจอร์หลัก) **ไม่ส่ง** ชื่อไฟล์ ชื่อโปรเจกต์ เนื้อหาวิดีโอ/เสียง ข้อความ อีเมล หรือข้อมูลส่วนตัว · ปิดได้ทุกเมื่อในหน้า **เกี่ยวกับแอป**
+- **ล็อกอิน Google (ไม่บังคับ):**
+  - ใช้งานตัดต่อและส่งออกได้ครบโดยไม่ต้องเข้าสู่ระบบ หากเลือกเข้าสู่ระบบจะใช้เบราว์เซอร์ของเครื่อง (OAuth 2.0 ผ่าน `127.0.0.1` + PKCE) เข้าสู่ Firebase Authentication (โปรเจกต์ `glee-21`) และเข้ารหัสโทเคนด้วย Windows DPAPI ในเครื่อง ลบบัญชีและข้อมูลได้ทุกเมื่อจากกล่องบัญชี
+- **การเช็กรุ่นใหม่:** แอปเช็กรุ่นใหม่จาก GitHub (`updates/maewclip.json`) ทุกครั้งที่เปิด ไม่ส่งข้อมูลของคุณ ปิดได้ในหน้าเกี่ยวกับแอป
+
 ---
 
 ## English Summary
 
-- **Offline-First & No Ads:** All four Windows desktop apps (**GLee Cut**, **GLee Play**, **GLee GOK Live**, and **GLee Load**) process your files locally on your PC. None of them contain ads or collect personal data for advertising.
-- **Update Checks:** The app checks GitHub for a new version once a day without sending any of your personal data; this can be turned off in Settings.
-- **Anonymous Usage Counter:** All apps include a **"Help improve the app"** toggle that sends only anonymous usage counts via Google Analytics 4 Measurement Protocol and never sends file names, URLs, paths, cookies, or personal identifiers (OFF by default in GLee Cut, GLee Play, and GLee GOK Live; ON by default in GLee Load and toggleable OFF anytime in Settings).
-- **Optional Google Sign-In & Cloud Settings Sync:** All core features work without signing in. **GLee Load** has no sign-in system at all. For GLee Cut, GLee Play, and GLee GOK Live, if you choose to sign in with Google (via your system browser using OAuth 2.0 + PKCE and Firebase Authentication under project `glee-21`, with local refresh tokens encrypted via Windows DPAPI), only your app preferences/presets are synced to Cloud Firestore (`users/{uid}/maewcut/`, `users/{uid}/maewplay/settings`, or `apps/gok/users/{uid}`). Media files, user API keys, webhooks, and chat/viewer data are never uploaded. You can delete an app's cloud data or delete your entire account at any time from inside the app's settings.
+- **Offline-First & No Ads:** All five Windows desktop apps (**GLee Cut**, **GLee Play**, **GLee GOK Live**, **GLee Load**, and **GLee Clip**) process your files locally on your PC. None of them contain ads or collect personal data for advertising.
+- **Update Checks:** The app checks GitHub for a new version without sending any of your personal data; this can be turned off in Settings / About.
+- **Anonymous Usage Counter:** All apps include a **"Help improve the app"** toggle that sends only anonymous usage counts via Google Analytics 4 Measurement Protocol and never sends file names, URLs, paths, cookies, or personal identifiers (OFF by default in GLee Cut, GLee Play, GLee GOK Live, and GLee Clip; ON by default in GLee Load and toggleable OFF anytime in Settings).
+- **Optional Google Sign-In & Cloud Settings Sync:** All core features work without signing in. **GLee Load** has no sign-in system at all. For GLee Cut, GLee Play, GLee GOK Live, and GLee Clip, if you choose to sign in with Google (via your system browser using OAuth 2.0 + PKCE and Firebase Authentication under project `glee-21`, with local refresh tokens encrypted via Windows DPAPI), media files, project videos, user API keys, webhooks, and chat/viewer data are never uploaded. You can delete your app data or delete your entire account at any time from inside the app.
 - **Full Online Policy:** [https://glee-21.firebaseapp.com/privacy.html](https://glee-21.firebaseapp.com/privacy.html)

@@ -1,0 +1,34 @@
+{
+  "app": "maewclip",
+  "version": "1.2.12",
+  "date": "2026-12-06",
+  "min_auto": "1.2.12",
+  "notes": {
+    "th": [
+      "ลากยืด-หดหลายคลิปพร้อมกันข้ามหลายเลเยอร์ (สื่อวิดีโอ/เสียงจำกัดขอบเขตต้นฉบับ คลิปภาพ/สติกเกอร์/ข้อความ/เอฟเฟกต์/ฟิลเตอร์ยืดอิสระ พร้อมกันชน, Esc ยกเลิก, Undo 1 ขั้น และตัดชุด [ / ])",
+      "สติกเกอร์แถบชื่อเพลงกำลังเล่น (Now Playing): คลื่นสเปกตรัม 4 ขีดเด้งตามจังหวะเพลงจริงทั้งพรีวิว 60 FPS และไฟล์ส่งออก MP4/MOV/GIF",
+      "สติกเกอร์วงกลมสเปกตรัมรอบปกแบบใหม่: กลางโปร่งใส ขอบโลหะ แท่งคลื่นหัวมนสีขาว 96 แท่ง ลำแสงสะท้อนสีหมุนวนตามเข็มนาฬิกา ปรับสีแสงสะท้อนได้อิสระในแผงขวา",
+      "แยกอิสระแทร็กที่ล็อกกุญแจสมบูรณ์: คลิกทะลุเลเยอร์ล็อกบนจอพรีวิวได้ แทร็กข้างเคียงลาก ยืด-หด ตัดแบ่ง คลิกขวา และแทรกแทร็กบน-ล่างได้ลื่นไม่ติดขัด",
+      "รองรับระบบอัปเดตอัตโนมัติในตัวโปรแกรมมาตรฐาน GLee (glee-core v1.1.2) ตรวจลายเซ็น Ed25519 และ SHA-256"
+    ],
+    "en": [
+      "Multi-select batch trim across layers (finite video/audio clamped to source bounds, creative clips extend freely, same-track collision safety, Esc cancel, 1-step Undo, batch [ / ] trim)",
+      "Audio-reactive 4-bar equalizer on Now Playing sticker synced across 60 FPS DX12 preview and O(1)-RAM MP4/MOV/GIF export",
+      "Upgraded Cover Ring spectrum sticker with hollow center, metallic bezel, 96 rounded white bars, clockwise orbiting light reflection, and customizable G4 reflection colors",
+      "Complete track-lock isolation: click-through locked preview layers, jitter-safe adjacent track editing, between-track insertion above/below locked lanes, and accurate context menus",
+      "Built-in GLee auto-updater (glee-core v1.1.2) with Ed25519 signature and SHA-256 verification"
+    ]
+  },
+  "announcement": {
+    "th": "",
+    "en": ""
+  },
+  "files": {
+    "win-setup": {
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/clip-v1.2.12/GLee-Clip-1.2.12-Setup.exe",
+      "size": 156916050,
+      "sha256": "143c92758db1bc9ed65ed43da500bbdc002dbcb54cd3799434cc56f04c088c13"
+    }
+  },
+  "sig": "YOt3VQIvhpEA1mNJigzaT1BqVL8vNoKmezuG9o8bLv3HSB4otUQ6ltq4ZN+M0r31kgiNK+o9w51Jo7K2U5DxDA=="
+}
