@@ -1,18 +1,20 @@
 {
   "app": "maewplay",
-  "version": "1.1.8",
-  "date": "2026-11-27",
+  "version": "1.1.9",
+  "date": "2026-12-06",
   "min_auto": "1.0.12",
   "notes": {
     "th": [
-      "เล่นไฟล์เสียงทุกชนิด (MP3, WAV, FLAC, M4A, OGG ฯลฯ) ควบคุมได้เหมือนวิดีโอ: หมุนลูกกลิ้งเมาส์เพิ่ม/ลดเสียง และดับเบิลคลิกที่จอหรือการ์ดเพลงเพื่อขยาย/ย่อเต็มจอ",
-      "กดค้างแล้วลากตรงพื้นที่ว่างส่วนใดของหน้าต่างโปรแกรมก็ได้เพื่อย้ายตำแหน่งหน้าต่าง โดยปุ่ม เมนู แถบเวลา และแถบเสียงยังคงทำงานตามเดิม",
-      "เมนูคลิกขวาและเมนูย่อยขยับตำแหน่งเข้ากรอบจออัตโนมัติ ไม่เกินขอบจอ เห็นครบทั้ง 20 รายการทั้งจอ 100% และ 125%"
+      "เล่นไฟล์เสียง (ไม่ใช่ VDO) แสดงรูปปกเพลงที่ฝังอยู่ในไฟล์ได้ครบทุกฟอร์แมต (MP3, FLAC, M4A, OGG, OPUS, WAV, WMA ฯลฯ) ทั้งกลางหน้าจอและการ์ดเพลง และถ้าเพลงไม่มีรูปปกจะเว้นว่างไว้สะอาดตา",
+      "หน้าต่างเพลย์ลิสต์ไฮไลต์แถวเพลงที่กำลังเล่นชัดเจนครบทั้ง 3 ธีม พร้อมเลื่อนหน้าจอตามเพลงที่กำลังเล่นอัตโนมัติ (ทั้งตอนเปลี่ยนเพลง เปิดหน้าต่างกลางคัน และหลังลบ/ย้าย/เรียงรายการ)",
+      "จำตำแหน่ง ขนาด และสถานะหน้าต่างล่าสุด (รวมขยายเต็มและตำแหน่งเพลย์ลิสต์) รวมถึงทุกค่าที่ผู้ใช้กดตั้งไว้ข้ามการปิด-เปิดใหม่ทั้งหมด ยกเว้นเมื่อกดคืนค่าเองในหน้าตั้งค่า F2",
+      "แก้บั๊กตัวเล่นสื่อ: สุ่มเพลงทำงานจริงตอนจบแทร็กโดยไม่ซ้ำเพลงเดิม, โหมดวนซ้ำปิดไม่หลุดไปวน, เพลย์ลิสต์ลบ/ย้าย/เรียงไม่หลงเพลง, และปุ่มจับภาพทำงานตามค่า F2"
     ],
     "en": [
-      "Audio files (MP3, WAV, FLAC, M4A, OGG, etc.) now share video mouse controls: scroll wheel adjusts volume and double-clicking the stage or music card expands/restores fullscreen",
-      "Click-and-hold drag any non-interactive area of the window to move the app smoothly while all buttons, menus, seekbar, and volume slider keep their normal behavior",
-      "Right-click context menu and all submenus automatically stay inside the screen work area without overflowing at 100% and 125% DPI, keeping all 20 items visible"
+      "Audio playback displays embedded album cover art (MP3, FLAC, M4A, OGG, OPUS, WAV, WMA, etc.) on both the stage and music card, leaving the cover area cleanly blank when no art is embedded",
+      "Playlist highlights the currently playing track clearly across all 3 themes and automatically scrolls to keep it visible on track changes, reopen, and remove/move/sort",
+      "Accurately restores exact last window position, size, and maximized state (plus playlist dock/float bounds) and persists all user toggles and settings across restarts until explicitly reset in F2 Settings",
+      "Media player bug fixes: Shuffle works at EOF without back-to-back repeats, Repeat Off stops cleanly, playlist edits preserve active track, and Capture respects F2 CaptureAction"
     ]
   },
   "announcement": {
@@ -21,10 +23,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/play-v1.1.8/GLee-Play-1.1.8-Setup.exe",
-      "size": 62566510,
-      "sha256": "3d49093783d8884492416c2d1168ec8f27c2f8d9aefde2f12c3605d9516b83d8"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/play-v1.1.9/GLee-Play-1.1.9-Setup.exe",
+      "size": 62603900,
+      "sha256": "034068e069cc7b6995169872a72b12cf57866ddf62a1eb397a4f3a07467863c4"
     }
   },
-  "sig": "dpEZuhpky9UIyuaIY27gRPWxrkI5G6uJ8Wm2P6JnsYZp10sqRufCSzUIb3MN2RoFD93mVAfLLErT1KtAfe7DDA=="
+  "sig": "2pCfZPyEed1gHvDHzAqM4Gdu8EfFP3wloJ95A5ROYASnb2eMpWqA2nkR6d+PYK/4ka/9PH84ATlt9U5wNAfsCg=="
 }
