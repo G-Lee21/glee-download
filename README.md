@@ -169,23 +169,23 @@
         <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, multi-select batch trim, audio-reactive spectrum stickers (4-bar Now Playing and customizable orbiting cover ring), effects, filters, transitions, .SRT/.ASS/.LRC subtitles, O(1)-RAM long-form MP4/MOV/GIF export, GLee Cut audio roundtrip, and built-in auto-updates.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/clip-v1.0.0/GLee-Clip-1.0.0-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดคลิปมาเย้ย โปรแกรม 1.0.0 · Download GLee Clip 1.0.0" height="28" align="absmiddle" /></a>
-        &nbsp;<strong>โปรแกรม 1.0.0</strong>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/clip-v1.0.1/GLee-Clip-1.0.1-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดคลิปมาเย้ย โปรแกรม 1.0.1 · Download GLee Clip 1.0.1" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.0.1</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
-        &nbsp;·&nbsp;<code>149.50 MB</code>
+        &nbsp;·&nbsp;<code>149.53 MB</code>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/tag/clip-v1.0.0">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>c9c428dc1ce45aefa25a36c291ed29cbb87b48de008f6ebfe367f18a57c3020a</code>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/clip-v1.0.1">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>d86f0de568c7503aabe64ca6394e990872f476c615d022faa6a1bd9dc23f1689</code>
       </p>
       <p>
-        ติดตั้งรุ่น 1.0.0 ครั้งเดียว ต่อจากนั้นสามารถกดอัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256)<br />
-        <em>Install version 1.0.0 once to receive future updates directly inside the app (Ed25519 + SHA-256 verified).</em>
+        ติดตั้งรุ่น 1.0.0 ขึ้นไปครั้งเดียว ต่อจากนั้นสามารถกดอัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256)<br />
+        <em>Install version 1.0.0 or newer once to receive future updates directly inside the app (Ed25519 + SHA-256 verified).</em>
       </p>
       <details open>
         <summary><strong>ภาพหน้าจอ · Screenshot</strong></summary>
         <br />
-        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก แมวดำตัดคลิปมาเย้ย (GLee Clip) โปรแกรม 1.0.0" width="680" />
+        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก แมวดำตัดคลิปมาเย้ย (GLee Clip) โปรแกรม 1.0.1" width="680" />
       </details>
     </td>
   </tr>

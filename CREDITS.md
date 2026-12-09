@@ -1,6 +1,6 @@
 # เครดิตชิ้นส่วนและสัญญาอนุญาต · Third-Party Credits & Licenses
 
-โปรแกรมในคลัง `G-Lee21/glee-download` ใช้ชิ้นส่วนโอเพนซอร์สที่มีใบอนุญาตชัดเจน: **GLee Cut, GLee Play, GLee GOK Live, GLee Stock และ GLee Load** ใช้เฉพาะชิ้นส่วนแบบ **ใช้ได้อิสระ** (MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, Unlicense, CC0-1.0, SIL OFL 1.1) และ **แบ่งปันเฉพาะชิ้นส่วน** (LGPL, MPL โดยแยกไฟล์อิสระและไม่ได้แก้ไขตัวชิ้นส่วน) — ไม่มี GPL/AGPL · ส่วน **แมวดำตัดคลิปมาเย้ย (GLee Clip)** ใช้เครื่องยนต์วิดีโอ **Concat Engine (`AGPL-3.0-or-later`)** ควบคู่กับ **FFmpeg LGPL (`n8.1.3` / `n9.0.2`)** ตามรายละเอียดในหัวข้อที่ 5 ด้านล่าง
+โปรแกรมในคลัง `G-Lee21/glee-download` ใช้ชิ้นส่วนโอเพนซอร์สที่มีใบอนุญาตชัดเจน: **GLee Cut, GLee Play, GLee GOK Live, GLee Stock และ GLee Load** ใช้เฉพาะชิ้นส่วนแบบ **ใช้ได้อิสระ** (MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, Unlicense, CC0-1.0, SIL OFL 1.1) และ **แบ่งปันเฉพาะชิ้นส่วน** (LGPL, MPL โดยแยกไฟล์อิสระและไม่ได้แก้ไขตัวชิ้นส่วน) — ไม่มี GPL/AGPL · ส่วน **แมวดำตัดคลิปมาเย้ย (GLee Clip)** ใช้เครื่องยนต์วิดีโอ **Concat Engine (`AGPL-3.0-or-later`)** ควบคู่กับ **FFmpeg LGPL (`n8.1.4` / `n9.0.2`)** ตามรายละเอียดในหัวข้อที่ 5 ด้านล่าง
 
 ---
 
@@ -15,7 +15,7 @@
 | **แมวดำตัดเพลงมาเย้ย (GLee Cut)** | `vendor/audio-decode-wma/src/wma.wasm.js` (FFmpeg WMA decoder) | audiojs/decode | LGPL-2.1+ | https://github.com/audiojs/decode · https://ffmpeg.org/ |
 | **แมวดำดูหนังมาเย้ย (GLee Play)** | `vendor/libmpv-2.dll` (mpv + FFmpeg non-GPL build, `-Dgpl=false`) | mpv `v0.42.0-191-gd11ffba25` / FFmpeg `N-129157-g9ced9e345` | LGPLv2.1+ / LGPLv3+ | https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-11-20-d11ffba253 · https://github.com/mpv-player/mpv · https://ffmpeg.org/ |
 | **แมวดำดูหนังมาเย้ย (GLee Play)** | `vendor/ffmpeg.exe` (non-GPL build, `--enable-version3`, ไม่มี `--enable-gpl`) | FFmpeg `N-129157-g9ced9e345` | LGPLv3+ | https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-11-20-d11ffba253 · https://ffmpeg.org/ |
-| **แมวดำตัดคลิปมาเย้ย (GLee Clip)** | `avcodec-62.dll` / `avformat-62.dll` / `avfilter-11.dll` / `avutil-60.dll` / `swresample-6.dll` / `swscale-9.dll` (BtbN Win64 LGPL Shared) | FFmpeg `n8.1.3` | LGPL-3.0-or-later | https://ffmpeg.org/ · https://github.com/BtbN/FFmpeg-Builds |
+| **แมวดำตัดคลิปมาเย้ย (GLee Clip)** | `avcodec-62.dll` / `avformat-62.dll` / `avfilter-11.dll` / `avutil-60.dll` / `swresample-6.dll` / `swscale-9.dll` (BtbN Win64 LGPL Shared) | FFmpeg `n8.1.4` | LGPL-3.0-or-later | https://ffmpeg.org/ · https://github.com/BtbN/FFmpeg-Builds |
 | **แมวดำตัดคลิปมาเย้ย (GLee Clip)** | `ffmpeg-lgpl/` (BtbN Win64 LGPL Shared) | FFmpeg `n9.0.2` | LGPL-3.0-or-later | https://ffmpeg.org/ · https://github.com/BtbN/FFmpeg-Builds |
 
 - **ภาษาไทย:**
@@ -90,14 +90,14 @@
 
 ---
 
-## 5. แมวดำตัดคลิปมาเย้ย (GLee Clip) — โปรแกรม 1.0.0
+## 5. แมวดำตัดคลิปมาเย้ย (GLee Clip) — โปรแกรม 1.0.1
 
 | ชิ้นส่วน | รุ่น | สัญญาอนุญาต | แบบ | ต้นทาง |
 |---|---|---|---|---|
 | Concat Engine Crates (`concat-core`, `concat-media`, `concat-stretch`) | 0.2.13 | AGPL-3.0-or-later | เปิดเผยซอร์สตามเงื่อนไข AGPL | https://github.com/jub0t/Concat |
-| FFmpeg พรีวิว (`avcodec-62.dll`..`swscale-9.dll`, BtbN LGPL Shared) | n8.1.3 | LGPL-3.0-or-later | แบ่งปันเฉพาะชิ้นส่วน (แยกไฟล์ ไม่แก้ไข) | https://ffmpeg.org/ · https://github.com/BtbN/FFmpeg-Builds |
+| FFmpeg พรีวิว (`avcodec-62.dll`..`swscale-9.dll`, BtbN LGPL Shared) | n8.1.4 | LGPL-3.0-or-later | แบ่งปันเฉพาะชิ้นส่วน (แยกไฟล์ ไม่แก้ไข) | https://ffmpeg.org/ · https://github.com/BtbN/FFmpeg-Builds |
 | FFmpeg ส่งออก (`ffmpeg-lgpl/`, BtbN LGPL Shared) | n9.0.2 | LGPL-3.0-or-later | แบ่งปันเฉพาะชิ้นส่วน (แยกไฟล์ ไม่แก้ไข) | https://ffmpeg.org/ · https://github.com/BtbN/FFmpeg-Builds |
-| Tauri / wgpu / cpal / memmap2 / windows-rs / image / resvg / ffmpeg-the-third | ตาม `Cargo.lock` | MIT / Apache-2.0 / MPL-2.0 / WTFPL | ใช้ได้อิสระ / แบ่งปันเฉพาะชิ้นส่วน | https://github.com/tauri-apps/tauri · https://github.com/gfx-rs/wgpu · https://crates.io/ |
+| Tauri / wgpu / cpal / memmap2 / windows-rs / image / resvg / ffmpeg-the-third / `aes-gcm` / `flate2` | ตาม `Cargo.lock` | MIT / Apache-2.0 / MPL-2.0 / WTFPL | ใช้ได้อิสระ / แบ่งปันเฉพาะชิ้นส่วน | https://github.com/tauri-apps/tauri · https://github.com/gfx-rs/wgpu · https://crates.io/ |
 | whisper.cpp (`whisper-cli.exe`, `whisper.dll`, `ggml*.dll`) & Base Multilingual Model | b5907 / Base Q5_1 | MIT | ใช้ได้อิสระ | https://github.com/ggml-org/whisper.cpp · https://huggingface.co/ggerganov/whisper.cpp |
 | IBM Plex Sans Thai / Sarabun / Mali | 1.1.0 / 2.x / 5.3.0 | SIL OFL 1.1 | ฟอนต์ใช้ได้อิสระ | https://github.com/IBM/plex |
 | MinGW-w64 Runtime (`libstdc++-6.dll`, `libgcc_s_seh-1.dll`, `libwinpthread-1.dll`) | WinLibs GCC | GCC Runtime Library Exception 3.1 | ใช้ร่วมกับซอฟต์แวร์ได้ | https://www.mingw-w64.org/ |

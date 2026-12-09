@@ -1,22 +1,20 @@
 {
   "app": "maewclip",
-  "version": "1.0.0",
-  "date": "2026-12-06",
+  "version": "1.0.1",
+  "date": "2026-12-09",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "รุ่นเปิดตัวสาธารณะ 1.0.0 — ตัดต่อวิดีโอหลายเลเยอร์ลื่น 60 FPS บนการ์ดจอ DirectX 12 ทำงานในเครื่อง 100%",
-      "ลากยืด-หดหลายคลิปพร้อมกันข้ามหลายเลเยอร์ (สื่อวิดีโอ/เสียงจำกัดขอบเขตต้นฉบับ คลิปภาพ/สติกเกอร์/ข้อความ/เอฟเฟกต์/ฟิลเตอร์ยืดอิสระ พร้อมกันชน, Esc ยกเลิก, Undo 1 ขั้น และตัดชุด [ / ])",
-      "สติกเกอร์มืออาชีพ 20 แบบ + คลื่นเสียงเต้นสด 60 FPS (รวมแถบชื่อเพลง 4 ขีด และวงกลมสเปกตรัมรอบปกปรับสีแสงสะท้อนได้) พร้อมภาพปก .webp 36 รายการ",
-      "แยกอิสระแทร็กที่ล็อกกุญแจสมบูรณ์: คลิกทะลุเลเยอร์ล็อกบนจอพรีวิวได้ แทร็กข้างเคียงแก้ไขลื่นไม่ติดขัด",
-      "รองรับอัปเดตอัตโนมัติในตัวโปรแกรมมาตรฐาน GLee (glee-core v1.1.2) ตรวจลายเซ็น Ed25519 และ SHA-256"
+      "เสริมความปลอดภัยระดับ 1 (Level 1 Release Hardening): เข้ารหัสชุดหน้าตาโปรแกรมด้วย AES-256-GCM ถอดรหัสเฉพาะใน RAM รวมสโคปสคริปต์ (ลดขนาดลง 32.6%) และปิดพอร์ตดีบัก/DevTools ระดับคอมไพล์ในไบนารีจริง",
+      "ยกระดับการยืนยันตัวตน MCP เป็น DPAPI-v3: ไม่เขียนโทเคนข้อความดิบลงดิสก์ ยืนยันสิทธิ์ผ่าน Windows DPAPI ในหน่วยความจำทั้งหมด",
+      "ตัวติดตั้งและตัวถอนการติดตั้งมาตรฐาน GLee รุ่น 1.0.4: ป้องกันชุดหน้าตาภายในและลบเส้นทางเครื่องนักพัฒนาออก 0 รายการ",
+      "ปรับปรุงการแปลภาษาอังกฤษ (EN) ครบทุกจุด (Layout, Player, AI Assistant, All, Cover) และอัปเดตเอกสารเครดิต FFmpeg n8.1.4 / CREDITS.md ตรงรุ่น 100%"
     ],
     "en": [
-      "Public Release 1.0.0 — 60 FPS DirectX 12 multi-layer offline Windows video editor",
-      "Multi-select batch trim across layers (finite video/audio clamped safely to source bounds, creative clips extend freely with collision safety, Esc cancel, 1-step Undo, batch [ / ] trim)",
-      "20 pro stickers & 60 FPS audio-reactive spectrums (including 4-bar Now Playing and customizable orbiting Cover Ring) plus 36 lightweight .webp catalog thumbnails",
-      "Complete track-lock isolation: click-through locked preview layers and jitter-safe adjacent track editing",
-      "Built-in GLee auto-updater (glee-core v1.1.2) with Ed25519 signature and SHA-256 verification"
+      "Level 1 Release Hardening: AES-256-GCM encrypted RAM-only UI vault, dissolved single-scope script bundle (-32.6% size), and compile-time stripped CDP/DevTools in production binaries",
+      "DPAPI-v3 MCP authentication: zero plaintext token written to disk; all bridge auth verified strictly in RAM via Windows DPAPI",
+      "Hardened GLee Standard Installer & Uninstaller v1.0.4 with masked/compressed shell UI and zero developer path strings",
+      "Completed English UI translations (Layout, Player, AI Assistant, All, Cover) and updated FFmpeg n8.1.4 / CREDITS.md parity"
     ]
   },
   "announcement": {
@@ -25,10 +23,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/clip-v1.0.0/GLee-Clip-1.0.0-Setup.exe",
-      "size": 156762068,
-      "sha256": "c9c428dc1ce45aefa25a36c291ed29cbb87b48de008f6ebfe367f18a57c3020a"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/clip-v1.0.1/GLee-Clip-1.0.1-Setup.exe",
+      "size": 156796827,
+      "sha256": "d86f0de568c7503aabe64ca6394e990872f476c615d022faa6a1bd9dc23f1689"
     }
   },
-  "sig": "YLlJNGqYPq0r61HIZKnaCGHmDeVWS2zjJOkgaEmrkStjH3N4Fwmei9u+NYRZWYpI/SQl/aq4rs6VquPloRluAQ=="
+  "sig": "T9xyjPvIj9aX7p3hhAT9jrCD722lVkP+Z3rHTFCmwyniXkU4gWsGMEVwlCc0O7BnRNLvCC6J/+EwmS1fcmAABw=="
 }
