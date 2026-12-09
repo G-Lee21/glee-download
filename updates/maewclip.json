@@ -1,20 +1,20 @@
 {
   "app": "maewclip",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "date": "2026-12-09",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "เสริมความปลอดภัยระดับ 1 (Level 1 Release Hardening): เข้ารหัสชุดหน้าตาโปรแกรมด้วย AES-256-GCM ถอดรหัสเฉพาะใน RAM รวมสโคปสคริปต์ (ลดขนาดลง 32.6%) และปิดพอร์ตดีบัก/DevTools ระดับคอมไพล์ในไบนารีจริง",
-      "ยกระดับการยืนยันตัวตน MCP เป็น DPAPI-v3: ไม่เขียนโทเคนข้อความดิบลงดิสก์ ยืนยันสิทธิ์ผ่าน Windows DPAPI ในหน่วยความจำทั้งหมด",
-      "ตัวติดตั้งและตัวถอนการติดตั้งมาตรฐาน GLee รุ่น 1.0.4: ป้องกันชุดหน้าตาภายในและลบเส้นทางเครื่องนักพัฒนาออก 0 รายการ",
-      "ปรับปรุงการแปลภาษาอังกฤษ (EN) ครบทุกจุด (Layout, Player, AI Assistant, All, Cover) และอัปเดตเอกสารเครดิต FFmpeg n8.1.4 / CREDITS.md ตรงรุ่น 100%"
+      "จัดเรียงหัวแถวไทม์ไลน์ 5 คอลัมน์ตรงแนวเป๊ะทุกแทร็ก (0.0 px drift) แสดงแถวเดียวเสมอไม่มีปุ่มตกบรรทัดที่ 2 พร้อมเมนูคลิกขวาปรับความสูงแทร็กและขนาดคลื่นเสียง",
+      "ย้ายปุ่ม ปก (38x38 px) ไปอยู่หน้าคลิปหลักที่ 00:00 ด้านขวาเส้นคั่น พร้อมแสดงภาพปกจริงและปรับขนาดอัตโนมัติในโหมดแทร็กสั้น",
+      "เพิ่มระบบยุบ/ขยายแผงหัวแถว (132px <-> 36px ลื่น 200ms) พร้อมป้าย ซ่อนแผง / ขยายแผง รองรับทั้งลาก คลิก และคีย์บอร์ด เพิ่มพื้นที่ตัดต่อได้อีก +96 px",
+      "คงมาตรฐานความปลอดภัยระดับ 1 ครบทุกชั้น (AES-256-GCM RAM Vault, ปิด CDP/DevTools, MCP DPAPI-v3 และตัวติดตั้ง/ตัวถอน v1.0.4)"
     ],
     "en": [
-      "Level 1 Release Hardening: AES-256-GCM encrypted RAM-only UI vault, dissolved single-scope script bundle (-32.6% size), and compile-time stripped CDP/DevTools in production binaries",
-      "DPAPI-v3 MCP authentication: zero plaintext token written to disk; all bridge auth verified strictly in RAM via Windows DPAPI",
-      "Hardened GLee Standard Installer & Uninstaller v1.0.4 with masked/compressed shell UI and zero developer path strings",
-      "Completed English UI translations (Layout, Player, AI Assistant, All, Cover) and updated FFmpeg n8.1.4 / CREDITS.md parity"
+      "Laser-aligned 5-column single-row timeline track headers (0.0 px drift) across all 8 track types with zero two-row wrapping and right-click height/waveform menu",
+      "Relocated Cover button (38x38 px) beside 00:00 on the Main Video track in a dedicated lead-in gutter with live cover preview and compact mode scaling",
+      "Added collapsible track header panel (132px <-> 36px, 200ms smooth transition) with Hide/Expand panel handle supporting drag, click, and keyboard (+96 px extra workspace)",
+      "Maintains full Level 1 Release Hardening (AES-256-GCM RAM-only UI vault, compile-time stripped CDP/DevTools, DPAPI-v3 MCP auth, and hardened installer/uninstaller v1.0.4)"
     ]
   },
   "announcement": {
@@ -23,10 +23,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/clip-v1.0.1/GLee-Clip-1.0.1-Setup.exe",
-      "size": 156796827,
-      "sha256": "d86f0de568c7503aabe64ca6394e990872f476c615d022faa6a1bd9dc23f1689"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/clip-v1.0.2/GLee-Clip-1.0.2-Setup.exe",
+      "size": 156814299,
+      "sha256": "de193204a5b9b560008047fd41df4a9a0f7bbcc53f84d4a904b9cf00c87c7e7f"
     }
   },
-  "sig": "T9xyjPvIj9aX7p3hhAT9jrCD722lVkP+Z3rHTFCmwyniXkU4gWsGMEVwlCc0O7BnRNLvCC6J/+EwmS1fcmAABw=="
+  "sig": "ppeBWRh7QBG6DWJ4Gg5ZelpsW58ePrVrmeDgxB0tcTWJKQZBmDmIVt1XnoDXuv4FCHLO6AO+ssov+kcYUSOaDg=="
 }
