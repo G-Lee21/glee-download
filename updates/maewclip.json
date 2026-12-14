@@ -1,20 +1,22 @@
 {
   "app": "maewclip",
-  "version": "1.0.2",
-  "date": "2026-12-09",
+  "version": "1.1.0",
+  "date": "2026-12-14",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "จัดเรียงหัวแถวไทม์ไลน์ 5 คอลัมน์ตรงแนวเป๊ะทุกแทร็ก (0.0 px drift) แสดงแถวเดียวเสมอไม่มีปุ่มตกบรรทัดที่ 2 พร้อมเมนูคลิกขวาปรับความสูงแทร็กและขนาดคลื่นเสียง",
-      "ย้ายปุ่ม ปก (38x38 px) ไปอยู่หน้าคลิปหลักที่ 00:00 ด้านขวาเส้นคั่น พร้อมแสดงภาพปกจริงและปรับขนาดอัตโนมัติในโหมดแทร็กสั้น",
-      "เพิ่มระบบยุบ/ขยายแผงหัวแถว (132px <-> 36px ลื่น 200ms) พร้อมป้าย ซ่อนแผง / ขยายแผง รองรับทั้งลาก คลิก และคีย์บอร์ด เพิ่มพื้นที่ตัดต่อได้อีก +96 px",
-      "คงมาตรฐานความปลอดภัยระดับ 1 ครบทุกชั้น (AES-256-GCM RAM Vault, ปิด CDP/DevTools, MCP DPAPI-v3 และตัวติดตั้ง/ตัวถอน v1.0.4)"
+      "แก้ชิ้นงานหดตัวขณะลากปรับหรือขยายขนาดบนจอพรีวิวครบทุกชนิดคลิป (ข้อความ คำบรรยาย สติกเกอร์ สเปกตรัม วิดีโอ/รูป คลิปแบบรวม) พร้อมลากสไลเดอร์แผงขวา 60 FPS และรีเรนเดอร์ Hi-DPI คมชัด",
+      "ลากคลิปข้ามเลเยอร์ชนเลเยอร์ที่วางไม่ได้ ให้ลงเลเยอร์แรกที่วางได้ทันทีแทนเด้งกลับที่เดิม พร้อมคงกฎแยกชนิดแทร็กไม่ปนกัน",
+      "เพิ่มการเลื่อนแทร็กแนวตั้งอัตโนมัติ (ขึ้น-ลง) ขณะลากคลุมเลือกหลายคลิป (Marquee Selection)",
+      "แก้ปุ่ม Esc (ออกจากเต็มจอ) และ Space (เล่น/หยุด) ในพรีวิวเต็มจอให้ติดทุกครั้ง 100%",
+      "เปิดหน้าต่างเลือกฟอนต์แล้วเด้งตรงฟอนต์เดิมที่เลือกอยู่ทันที และส่งออกไฟล์เสร็จเล่นพรีวิวในหน้าเดิมทันที"
     ],
     "en": [
-      "Laser-aligned 5-column single-row timeline track headers (0.0 px drift) across all 8 track types with zero two-row wrapping and right-click height/waveform menu",
-      "Relocated Cover button (38x38 px) beside 00:00 on the Main Video track in a dedicated lead-in gutter with live cover preview and compact mode scaling",
-      "Added collapsible track header panel (132px <-> 36px, 200ms smooth transition) with Hide/Expand panel handle supporting drag, click, and keyboard (+96 px extra workspace)",
-      "Maintains full Level 1 Release Hardening (AES-256-GCM RAM-only UI vault, compile-time stripped CDP/DevTools, DPAPI-v3 MCP auth, and hardened installer/uninstaller v1.0.4)"
+      "Fixed live canvas shrink while dragging, resizing, or adjusting sliders across all clip types with exact 1:1 GPU parity and Hi-DPI re-rasterization",
+      "Dragging a clip onto an incompatible layer now lands on the nearest valid layer with a live insert line instead of bouncing back",
+      "Added vertical auto-scroll during timeline marquee box selection",
+      "Made Esc and Space 100% reliable in Cinema Fullscreen across main WebView2, floating HUD, and DX12 host",
+      "Font picker now reopens centered on the active font, and export preview auto-plays inline upon completion"
     ]
   },
   "announcement": {
@@ -23,10 +25,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/clip-v1.0.2/GLee-Clip-1.0.2-Setup.exe",
-      "size": 156814299,
-      "sha256": "de193204a5b9b560008047fd41df4a9a0f7bbcc53f84d4a904b9cf00c87c7e7f"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/clip-v1.1.0/GLee-Clip-1.1.0-Setup.exe",
+      "size": 236677504,
+      "sha256": "6d9b18f2dabe83aba8368eacd6e366e3e875d5d0800d3cf8fe9a8be79959b20f"
     }
   },
-  "sig": "ppeBWRh7QBG6DWJ4Gg5ZelpsW58ePrVrmeDgxB0tcTWJKQZBmDmIVt1XnoDXuv4FCHLO6AO+ssov+kcYUSOaDg=="
+  "sig": "ogF92h8gG01pKwUPSvO8ODMZ2yKNtx4NXys5kLVwV827VmLnqgQFIcu0OLKAmwDgzqFONPn4Z/LXQ/HIkswlDw=="
 }
