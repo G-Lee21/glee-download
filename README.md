@@ -23,30 +23,30 @@
     <td valign="top">
       <h3>แมวดำตัดเพลงมาเย้ย (GLee Cut)</h3>
       <p>
-        โปรแกรมตัดต่อ แต่งเสียง และแปลงไฟล์เสียงบน Windows 3 ธีมมาตรฐาน (ขาว · ดำ · สีรุ่ง) ริบบอนไล่สี 10 หมวด เชื่อมส่งเสียงไป-กลับกับแมวดำตัดคลิปมาเย้ย (GLee Clip) อัปเดตในโปรแกรมได้ ใช้งานได้ครบแบบไม่ต้องต่อเน็ต ไฟล์เสียงอยู่ในเครื่องคุณ 100%<br />
-        <em>Offline-first Windows audio editor, effects suite, and batch converter with 3 clean themes (White · Black · Candy), 10-category gradient ribbon, GLee Clip roundtrip interop, and built-in auto-updates. Your audio files stay 100% on your PC.</em>
+        โปรแกรมตัดต่อ แต่งเสียง และแปลงไฟล์เสียงบน Windows 3 ธีมมาตรฐาน (ขาว · ดำ · ลูกกวาด) ริบบอนไล่สี 10 หมวด หน้าต่างตั้งค่าลอยกลางจอ พร้อมสำรองไฟล์ทับ 7 วัน รายงานปัญหา ZIP สำรองค่าตั้ง <code>.gleebackup</code> เชื่อมส่งเสียงไป-กลับกับแมวดำตัดคลิปมาเย้ย (GLee Clip) อัปเดตในโปรแกรมได้ ใช้งานได้ครบแบบไม่ต้องต่อเน็ต ไฟล์เสียงอยู่ในเครื่องคุณ 100%<br />
+        <em>Offline-first Windows audio editor, effects suite, and batch converter with 3 clean themes (White · Black · Candy), 10-category gradient ribbon, floating settings modal, 7-day overwrite safety backups, problem report ZIP, <code>.gleebackup</code> settings backup/restore, GLee Clip roundtrip interop, and built-in auto-updates. Your audio files stay 100% on your PC.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/cut-v1.2.8/GLee-Cut-1.2.8-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดเพลงมาเย้ย โปรแกรม 1.2.8 · Download GLee Cut 1.2.8" height="28" align="absmiddle" /></a>
-        &nbsp;<strong>โปรแกรม 1.2.8</strong>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/cut-v1.3.0/GLee-Cut-1.3.0-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดเพลงมาเย้ย โปรแกรม 1.3.0 · Download GLee Cut 1.3.0" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.3.0</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
-        &nbsp;·&nbsp;<code>6.45 MB</code>
+        &nbsp;·&nbsp;<code>7.14 MB</code>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/tag/cut-v1.2.8">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>28acb49375c4bf7edb490e7620478a67525b1713f7e63883257e2e29bef9710d</code>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/cut-v1.3.0">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>bd5df517138123fe424a52ad8795cc051ae578b5082e2b7197021db89795d426</code>
       </p>
       <p>
         ผู้ที่ลงรุ่นก่อน 1.2.8 ให้โหลดลงทับ 1 ครั้ง ต่อจากนั้นอัปเดตในโปรแกรมได้<br />
         <em>Users on versions earlier than 1.2.8: download and install once to enable in-app auto-updates.</em>
       </p>
       <details open>
-        <summary><strong>ภาพหน้าจอ · Screenshots (3 ธีม: ขาว · ดำ · สีรุ่ง)</strong></summary>
+        <summary><strong>ภาพหน้าจอ · Screenshots (3 ธีม: ขาว · ดำ · ลูกกวาด)</strong></summary>
         <br />
         <p><strong>ธีมขาว (White — ค่าเริ่มต้น)</strong></p>
         <img src="images/screen-glee-cut-white.png" alt="หน้าจอหลัก แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมขาว" width="680" />
-        <p><strong>ธีมดำ (Black) · ธีมสีรุ่ง (Candy)</strong></p>
-        <p><img src="images/screen-glee-cut-black.png" alt="แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมดำ" width="335" />&nbsp;&nbsp;<img src="images/screen-glee-cut-candy.png" alt="แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมสีรุ่ง" width="335" /></p>
+        <p><strong>ธีมดำ (Black) · ธีมลูกกวาด (Candy)</strong></p>
+        <p><img src="images/screen-glee-cut-black.png" alt="แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมดำ" width="335" />&nbsp;&nbsp;<img src="images/screen-glee-cut-candy.png" alt="แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมลูกกวาด" width="335" /></p>
       </details>
     </td>
   </tr>
