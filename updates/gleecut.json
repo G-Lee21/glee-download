@@ -1,14 +1,18 @@
 {
   "app": "gleecut",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "date": "2026-12-15",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "แก้หน้าคำบรรยายไม่ให้เลื่อนกระโดดเองตอนคลิกเปิด/ปิดกล่องเลือกโมเดล และรักษาตำแหน่งเลื่อนเดิมไว้ให้ผู้ใช้เลื่อนดูเองอย่างเป็นธรรมชาติ"
+      "ยกระดับความปลอดภัยตัวติดตั้งและการจัดการโปรเจกต์ครบชุด ป้องกันการติดตั้ง/ถอนทับแฟ้มร่วมกับโปรแกรมอื่น ย้ายและสำรองโปรเจกต์แบบปลอดภัยพร้อมตรวจสื่ออ้างอิงข้ามโปรเจกต์",
+      "แก้เสถียรภาพไทม์ไลน์ แยกประวัติ Undo ข้ามแท็บ ออกจากคลิปรวมซ้อนหลายชั้นก่อนสลับแท็บ ตรวจชื่อซ้ำ/ทับต้นฉบับทุกปลายทางส่งออก รองรับเปิดไฟล์จาก Explorer แยกขนาดพร็อกซี 720P/540P จริง และเพิ่มเมนูใช้/ลบพรีเซ็ตคลิป",
+      "แก้ระบบอัปเดตในแอปและแถบความคืบหน้า ผูก Undo ของ AI/MCP และงานถอดซับ/MaewCut กับไทม์ไลน์ต้นทาง และแปลเมนูภาษาอังกฤษครบชุด"
     ],
     "en": [
-      "Stopped unexpected auto-scroll jump when toggling the offline subtitle model drawer and preserved user scroll position across caption re-renders"
+      "Hardened installer and project storage safety: isolated install/uninstall against foreign folders, staged rollback on project move/backup/restore, and cross-project media reference protection",
+      "Improved timeline and export reliability: per-timeline clip Undo isolation, multi-level compound unwind on tab switch, overwrite/collision checks across all export outputs, Windows Explorer open-with support, real 720P/540P proxy sizing, and clip preset apply/delete UI",
+      "Fixed in-app updater modal/progress contract, bound AI/MCP Undo and subtitle/MaewCut jobs to their originating timeline, and completed English localization across settings, menus, and notifications"
     ]
   },
   "announcement": {
@@ -17,10 +21,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.3/GLee-Cut-1.0.3-Setup.exe",
-      "size": 236860624,
-      "sha256": "afd8a3f09c19e499b8ea7b384bbfaee3bd14d698d1af437c11fd27d39f404c0a"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.4/GLee-Cut-1.0.4-Setup.exe",
+      "size": 237020299,
+      "sha256": "d6c0ce7d6daac337b0fd1d3caf0370a769cefa8677f86a26306ab570639520ab"
     }
   },
-  "sig": "mbVVYPLcV/D8mLRFDkc0HPoVm+WzJA8NM4pr3b9r7y4I5kewhT4ufB+XVFFsm25wFKx3uhY6c3Ytj97JRpQzCQ=="
+  "sig": "DPqIKo7H1jOlyBT6IuFOEoIdioG3smpEDwMDS0+IJ6DKrXqu/B6zU3YbjJoEMKipBHrlsN+uENazJ2cmqF4YDQ=="
 }
