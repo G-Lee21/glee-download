@@ -169,14 +169,14 @@
         <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, honest multi-provider AI Assistant (Claude, Gemini, ChatGPT with strict Cloud-AI vs in-app routing &amp; durable chat history), Offline Whisper Large-v3-Turbo &amp; Pure AI subtitles, 206 fonts, 100 stickers &amp; audio-reactive spectrums, 56 SFX, MP4/MOV/GIF/SRT/FCP7 XML export, MaewCut audio roundtrip, and built-in Ed25519-verified auto-updates.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.1/GLee-Cut-1.0.1-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด GLee Cut 1.0.1 · Download GLee Cut 1.0.1" height="28" align="absmiddle" /></a>
-        &nbsp;<strong>โปรแกรม 1.0.1</strong>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.2/GLee-Cut-1.0.2-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด GLee Cut 1.0.2 · Download GLee Cut 1.0.2" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.0.2</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
-        &nbsp;·&nbsp;<code>225.91 MB</code>
+        &nbsp;·&nbsp;<code>225.93 MB</code>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/tag/gleecut-v1.0.1">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>361fb9dc63b1ee917cad54fbd7cc3905281c51bc04a6b39e091518c0cdfc621f</code>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/gleecut-v1.0.2">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>8870d23f9a80e8c8313ae6c94e9c83697b1fd2abac01d96df55263285caf1222</code>
       </p>
       <p>
         อัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256) · ย้ายโปรเจกต์และการตั้งค่าเดิมจาก GLee Clip มาให้อัตโนมัติ<br />
@@ -185,7 +185,7 @@
       <details open>
         <summary><strong>ภาพหน้าจอ · Screenshot</strong></summary>
         <br />
-        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก GLee Cut 1.0.1" width="680" />
+        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก GLee Cut 1.0.2" width="680" />
       </details>
     </td>
   </tr>

@@ -1,18 +1,18 @@
 {
   "app": "gleecut",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "date": "2026-12-15",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "แยกคำสั่ง AI โดยตรงกับเครื่องมือออโต้ในแอปอย่างชัดเจน: หากสั่งทำด้วย AI จะเรียกโมเดล AI โดยตรงไม่แอบใช้เครื่องมือในแอปแทน และหากไม่ระบุจะใช้เครื่องมือออโต้ในแอป ORMBG/MODNet",
-      "ปรับหน้าถอดคำบรรยายและเมนูคลิกขวาให้กระชับ เหลือ 2 โหมดหลัก (ออฟไลน์ และ AI ล้วน) พร้อมคัดแสดงโมเดลแนะนำตัวดีที่สุด Whisper Large-v3-Turbo รุ่นเดียว (คงตัวติดเครื่อง Base และปุ่มเลือกไฟล์ .bin จากคอม)",
-      "ไม่คัดลอกเซสชันเข้าสู่ระบบเก่า (auth.bin) ข้ามแอปจากการย้ายข้อมูล GLee Clip"
+      "ย้ายเมนูโหมดถอดซับ (ออฟไลน์ และ AI ล้วน) ไปไว้แถบเมนูด้านข้างคู่กับ นำเข้าซับ และ เพิ่มเอง จัดวางสะอาดตา",
+      "ปรับหน้าถอดซับเป็นพื้นเรียบสีเดียวไร้กรอบสีเขียว/ม่วง พร้อมปุ่มสีฟ้าเดียวและเมนูลอยของแอป โดยยังคงสีแยกประเภทของการ์ดไฟล์ซับและแถบซับบนไทม์ไลน์เหมือนเดิม",
+      "ตัดข้อความอธิบายรกๆ ออกทั้งหมด เหลือเฉพาะหัวข้อสั้นและปุ่มที่ใช้งานจริง"
     ],
     "en": [
-      "Strict Cloud-AI vs In-App cutout routing: explicit AI requests invoke Cloud AI directly without silently falling back to in-app tools; unspecified requests use fast free in-app ORMBG/MODNet",
-      "Streamlined Subtitles panel & context menu to 2 modes (Offline & Pure AI) with single recommended Whisper Large-v3-Turbo download while keeping built-in Base and custom PC .bin picker",
-      "Stopped cross-app migration of legacy auth.bin session files from GLee Clip"
+      "Moved Offline & Pure AI subtitle modes into the left sidebar alongside Import and Manual for a clean 4-item navigation layout",
+      "Redesigned subtitle forms to a flat neutral single-tone surface with app-native popovers while keeping distinct colors on subtitle file cards and timeline clips",
+      "Removed verbose hints, GPU banners, and redundant model badges for a crisp clutter-free workspace"
     ]
   },
   "announcement": {
@@ -21,10 +21,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.1/GLee-Cut-1.0.1-Setup.exe",
-      "size": 236880964,
-      "sha256": "361fb9dc63b1ee917cad54fbd7cc3905281c51bc04a6b39e091518c0cdfc621f"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.2/GLee-Cut-1.0.2-Setup.exe",
+      "size": 236899620,
+      "sha256": "8870d23f9a80e8c8313ae6c94e9c83697b1fd2abac01d96df55263285caf1222"
     }
   },
-  "sig": "zBQjRRZGBnCJMCkuGAJSj6D5Z3v5YdJuPAqwgqs2cH7ztsk/qCJeIwNY54sX5TUqSPBoZbzpkAUhcAAAbRlHCg=="
+  "sig": "IY4x8bU/rB1kAFSTrQfCQXZnQkSHbfx8WcfjbeFKtSLWEvXucRuYI+uidsompaq82P4uTw1Ru0GgClkeYGsqBA=="
 }
