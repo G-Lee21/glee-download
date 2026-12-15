@@ -1,18 +1,14 @@
 {
   "app": "gleecut",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "date": "2026-12-15",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "ย้ายเมนูโหมดถอดซับ (ออฟไลน์ และ AI ล้วน) ไปไว้แถบเมนูด้านข้างคู่กับ นำเข้าซับ และ เพิ่มเอง จัดวางสะอาดตา",
-      "ปรับหน้าถอดซับเป็นพื้นเรียบสีเดียวไร้กรอบสีเขียว/ม่วง พร้อมปุ่มสีฟ้าเดียวและเมนูลอยของแอป โดยยังคงสีแยกประเภทของการ์ดไฟล์ซับและแถบซับบนไทม์ไลน์เหมือนเดิม",
-      "ตัดข้อความอธิบายรกๆ ออกทั้งหมด เหลือเฉพาะหัวข้อสั้นและปุ่มที่ใช้งานจริง"
+      "แก้หน้าคำบรรยายไม่ให้เลื่อนกระโดดเองตอนคลิกเปิด/ปิดกล่องเลือกโมเดล และรักษาตำแหน่งเลื่อนเดิมไว้ให้ผู้ใช้เลื่อนดูเองอย่างเป็นธรรมชาติ"
     ],
     "en": [
-      "Moved Offline & Pure AI subtitle modes into the left sidebar alongside Import and Manual for a clean 4-item navigation layout",
-      "Redesigned subtitle forms to a flat neutral single-tone surface with app-native popovers while keeping distinct colors on subtitle file cards and timeline clips",
-      "Removed verbose hints, GPU banners, and redundant model badges for a crisp clutter-free workspace"
+      "Stopped unexpected auto-scroll jump when toggling the offline subtitle model drawer and preserved user scroll position across caption re-renders"
     ]
   },
   "announcement": {
@@ -21,10 +17,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.2/GLee-Cut-1.0.2-Setup.exe",
-      "size": 236899620,
-      "sha256": "8870d23f9a80e8c8313ae6c94e9c83697b1fd2abac01d96df55263285caf1222"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.3/GLee-Cut-1.0.3-Setup.exe",
+      "size": 236860624,
+      "sha256": "afd8a3f09c19e499b8ea7b384bbfaee3bd14d698d1af437c11fd27d39f404c0a"
     }
   },
-  "sig": "IY4x8bU/rB1kAFSTrQfCQXZnQkSHbfx8WcfjbeFKtSLWEvXucRuYI+uidsompaq82P4uTw1Ru0GgClkeYGsqBA=="
+  "sig": "mbVVYPLcV/D8mLRFDkc0HPoVm+WzJA8NM4pr3b9r7y4I5kewhT4ufB+XVFFsm25wFKx3uhY6c3Ytj97JRpQzCQ=="
 }
