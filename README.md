@@ -18,16 +18,16 @@
 <table>
   <tr>
     <td width="104" align="center" valign="top">
-      <img src="images/icon-glee-cut.png" alt="แมวดำตัดเพลงมาเย้ย (GLee Cut)" width="76" height="76" />
+      <img src="images/icon-glee-cut.png" alt="MaewCut (แมวดำตัดเพลงมาเย้ย)" width="76" height="76" />
     </td>
     <td valign="top">
-      <h3>แมวดำตัดเพลงมาเย้ย (GLee Cut)</h3>
+      <h3>MaewCut (แมวดำตัดเพลงมาเย้ย)</h3>
       <p>
-        โปรแกรมตัดต่อ แต่งเสียง และแปลงไฟล์เสียงบน Windows 3 ธีมมาตรฐาน (ขาว · ดำ · ลูกกวาด) ริบบอนไล่สี 10 หมวด หน้าต่างตั้งค่าลอยกลางจอ พร้อมสำรองไฟล์ทับ 7 วัน รายงานปัญหา ZIP สำรองค่าตั้ง <code>.gleebackup</code> เชื่อมส่งเสียงไป-กลับกับแมวดำตัดคลิปมาเย้ย (GLee Clip) อัปเดตในโปรแกรมได้ ใช้งานได้ครบแบบไม่ต้องต่อเน็ต ไฟล์เสียงอยู่ในเครื่องคุณ 100%<br />
-        <em>Offline-first Windows audio editor, effects suite, and batch converter with 3 clean themes (White · Black · Candy), 10-category gradient ribbon, floating settings modal, 7-day overwrite safety backups, problem report ZIP, <code>.gleebackup</code> settings backup/restore, GLee Clip roundtrip interop, and built-in auto-updates. Your audio files stay 100% on your PC.</em>
+        โปรแกรมตัดต่อ แต่งเสียง และแปลงไฟล์เสียงบน Windows 3 ธีมมาตรฐาน (ขาว · ดำ · ลูกกวาด) ริบบอนไล่สี 10 หมวด หน้าต่างตั้งค่าลอยกลางจอ พร้อมสำรองไฟล์ทับ 7 วัน รายงานปัญหา ZIP สำรองค่าตั้ง <code>.gleebackup</code> เชื่อมส่งเสียงไป-กลับกับ <strong>GLee Cut</strong> อัปเดตในโปรแกรมได้ ใช้งานได้ครบแบบไม่ต้องต่อเน็ต ไฟล์เสียงอยู่ในเครื่องคุณ 100%<br />
+        <em>Offline-first Windows audio editor, effects suite, and batch converter with 3 clean themes (White · Black · Candy), 10-category gradient ribbon, floating settings modal, 7-day overwrite safety backups, problem report ZIP, <code>.gleebackup</code> settings backup/restore, GLee Cut roundtrip interop, and built-in auto-updates. Your audio files stay 100% on your PC.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/cut-v1.3.0/GLee-Cut-1.3.0-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดเพลงมาเย้ย โปรแกรม 1.3.0 · Download GLee Cut 1.3.0" height="28" align="absmiddle" /></a>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/cut-v1.3.0/GLee-Cut-1.3.0-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด MaewCut โปรแกรม 1.3.0 · Download MaewCut 1.3.0" height="28" align="absmiddle" /></a>
         &nbsp;<strong>โปรแกรม 1.3.0</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
         &nbsp;·&nbsp;<code>7.14 MB</code>
@@ -44,9 +44,9 @@
         <summary><strong>ภาพหน้าจอ · Screenshots (3 ธีม: ขาว · ดำ · ลูกกวาด)</strong></summary>
         <br />
         <p><strong>ธีมขาว (White — ค่าเริ่มต้น)</strong></p>
-        <img src="images/screen-glee-cut-white.png" alt="หน้าจอหลัก แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมขาว" width="680" />
+        <img src="images/screen-glee-cut-white.png" alt="หน้าจอหลัก MaewCut (แมวดำตัดเพลงมาเย้ย) ธีมขาว" width="680" />
         <p><strong>ธีมดำ (Black) · ธีมลูกกวาด (Candy)</strong></p>
-        <p><img src="images/screen-glee-cut-black.png" alt="แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมดำ" width="335" />&nbsp;&nbsp;<img src="images/screen-glee-cut-candy.png" alt="แมวดำตัดเพลงมาเย้ย (GLee Cut) ธีมลูกกวาด" width="335" /></p>
+        <p><img src="images/screen-glee-cut-black.png" alt="MaewCut (แมวดำตัดเพลงมาเย้ย) ธีมดำ" width="335" />&nbsp;&nbsp;<img src="images/screen-glee-cut-candy.png" alt="MaewCut (แมวดำตัดเพลงมาเย้ย) ธีมลูกกวาด" width="335" /></p>
       </details>
     </td>
   </tr>
@@ -160,32 +160,32 @@
   </tr>
   <tr>
     <td width="104" align="center" valign="top">
-      <img src="images/icon-glee-clip.png" alt="แมวดำตัดคลิปมาเย้ย (GLee Clip)" width="76" height="76" />
+      <img src="images/icon-glee-cut-video.png" alt="GLee Cut" width="76" height="76" />
     </td>
     <td valign="top">
-      <h3>แมวดำตัดคลิปมาเย้ย (GLee Clip)</h3>
+      <h3>GLee Cut</h3>
       <p>
-        โปรแกรมตัดต่อวิดีโอหลายเลเยอร์บน Windows ทำงานในเครื่องเป็นหลัก เรนเดอร์พรีวิวการ์ดจอ DirectX 12 ลื่น 60 FPS รองรับลากยืด-หดหลายคลิปพร้อมกัน สติกเกอร์เส้นคลื่นเสียงเต้นตามจังหวะเพลงจริง (รวมแถบชื่อเพลง 4 ขีดและวงกลมสเปกตรัมรอบปกปรับสีแสงสะท้อนได้) เอฟเฟกต์ ฟิลเตอร์ การเปลี่ยนฉาก ซับไตเติล .SRT/.ASS/.LRC ส่งออก MP4/MOV/GIF รองรับคลิปยาวไม่กินแรม เชื่อมต่อส่งเสียงไป-กลับกับ GLee Cut และอัปเดตในโปรแกรมได้อัตโนมัติ<br />
-        <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, multi-select batch trim, audio-reactive spectrum stickers (4-bar Now Playing and customizable orbiting cover ring), effects, filters, transitions, .SRT/.ASS/.LRC subtitles, O(1)-RAM long-form MP4/MOV/GIF export, GLee Cut audio roundtrip, and built-in auto-updates.</em>
+        โปรแกรมตัดต่อวิดีโอหลายเลเยอร์บน Windows ทำงานในเครื่องเป็นหลัก เรนเดอร์พรีวิวการ์ดจอ DirectX 12 ลื่น 60 FPS พร้อมผู้ช่วย AI ครบทุกค่าย (Claude, Gemini, ChatGPT — รองรับสร้างภาพ แต่งภาพ ลบพื้นหลังออโต้ ORMBG/MODNet และประวัติแชตถาวร), ถอดซับคำบรรยาย 3 โหมด (ออฟไลน์ Whisper GPU · ออฟไลน์+AI · AI ล้วน), 206 ฟอนต์ไทย/อังกฤษ, สติกเกอร์ &amp; เส้นสเปกตรัมเสียง 100 แบบ, เสียงเอฟเฟกต์ 56 เสียง, ส่งออก MP4/MOV/GIF/SRT/FCP7 XML เชื่อมส่งเสียงไป-กลับกับ <strong>MaewCut</strong> และอัปเดตในโปรแกรมได้อัตโนมัติ<br />
+        <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, full-capability multi-provider AI Assistant (Claude, Gemini, ChatGPT + durable chat history), 3-mode AI &amp; offline Whisper subtitles, 206 fonts, 100 stickers &amp; audio-reactive spectrums, 56 SFX, MP4/MOV/GIF/SRT/FCP7 XML export, MaewCut audio roundtrip, and built-in Ed25519-verified auto-updates.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/clip-v1.1.0/GLee-Clip-1.1.0-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด แมวดำตัดคลิปมาเย้ย โปรแกรม 1.1.0 · Download GLee Clip 1.1.0" height="28" align="absmiddle" /></a>
-        &nbsp;<strong>โปรแกรม 1.1.0</strong>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.0/GLee-Cut-1.0.0-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด GLee Cut 1.0.0 · Download GLee Cut 1.0.0" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.0.0</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
-        &nbsp;·&nbsp;<code>225.71 MB</code>
+        &nbsp;·&nbsp;<code>225.84 MB</code>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/tag/clip-v1.1.0">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>6d9b18f2dabe83aba8368eacd6e366e3e875d5d0800d3cf8fe9a8be79959b20f</code>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/gleecut-v1.0.0">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>57b7225193d7bdec258d368c42eba2fb9ed85a64366da5e8bfee11aa3fac458d</code>
       </p>
       <p>
-        ติดตั้งรุ่น 1.0.1 ขึ้นไปครั้งเดียว ต่อจากนั้นสามารถกดอัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256)<br />
-        <em>Install version 1.0.1 or newer once to receive future updates directly inside the app (Ed25519 + SHA-256 verified).</em>
+        อัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256) · ย้ายโปรเจกต์และการตั้งค่าเดิมจาก GLee Clip มาให้อัตโนมัติ<br />
+        <em>Built-in in-app auto-updates (Ed25519 + SHA-256 verified) with automatic migration from legacy GLee Clip.</em>
       </p>
       <details open>
         <summary><strong>ภาพหน้าจอ · Screenshot</strong></summary>
         <br />
-        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก แมวดำตัดคลิปมาเย้ย (GLee Clip) โปรแกรม 1.1.0" width="680" />
+        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก GLee Cut 1.0.0" width="680" />
       </details>
     </td>
   </tr>
@@ -200,7 +200,7 @@
 | รายการ · Item | รายละเอียด · Details |
 |---|---|
 | **ระบบปฏิบัติการ / OS** | Windows 10 หรือ Windows 11 รุ่น 64-bit (`x86_64`) |
-| **ส่วนเสริมที่จำเป็น / Runtime** | GLee Cut, GLee Play และ GLee Clip ใช้ **Microsoft Edge WebView2** (มีมาพร้อม Windows 11 อยู่แล้ว และตัวติดตั้งจะช่วยติดตั้งให้อัตโนมัติหากเครื่องยังไม่มี) · *GLee Cut, GLee Play & GLee Clip use Microsoft Edge WebView2 (pre-installed on Windows 11; automatically handled by the installer if missing).* |
+| **ส่วนเสริมที่จำเป็น / Runtime** | GLee Cut, MaewCut และ GLee Play ใช้ **Microsoft Edge WebView2** (มีมาพร้อม Windows 11 อยู่แล้ว และตัวติดตั้งจะช่วยติดตั้งให้อัตโนมัติหากเครื่องยังไม่มี) · *GLee Cut, MaewCut & GLee Play use Microsoft Edge WebView2 (pre-installed on Windows 11; automatically handled by the installer if missing).* |
 | **การใช้งานออฟไลน์ / Offline** | ใช้งานฟีเจอร์หลักในเครื่องได้โดยไม่ต้องต่ออินเทอร์เน็ตและไม่ต้องล็อกอิน · *Core features work offline without signing in.* |
 
 ---
