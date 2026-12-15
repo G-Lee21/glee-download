@@ -165,18 +165,18 @@
     <td valign="top">
       <h3>GLee Cut</h3>
       <p>
-        โปรแกรมตัดต่อวิดีโอหลายเลเยอร์บน Windows ทำงานในเครื่องเป็นหลัก เรนเดอร์พรีวิวการ์ดจอ DirectX 12 ลื่น 60 FPS พร้อมผู้ช่วย AI ครบทุกค่าย (Claude, Gemini, ChatGPT — รองรับสร้างภาพ แต่งภาพ ลบพื้นหลังออโต้ ORMBG/MODNet และประวัติแชตถาวร), ถอดซับคำบรรยาย 3 โหมด (ออฟไลน์ Whisper GPU · ออฟไลน์+AI · AI ล้วน), 206 ฟอนต์ไทย/อังกฤษ, สติกเกอร์ &amp; เส้นสเปกตรัมเสียง 100 แบบ, เสียงเอฟเฟกต์ 56 เสียง, ส่งออก MP4/MOV/GIF/SRT/FCP7 XML เชื่อมส่งเสียงไป-กลับกับ <strong>MaewCut</strong> และอัปเดตในโปรแกรมได้อัตโนมัติ<br />
-        <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, full-capability multi-provider AI Assistant (Claude, Gemini, ChatGPT + durable chat history), 3-mode AI &amp; offline Whisper subtitles, 206 fonts, 100 stickers &amp; audio-reactive spectrums, 56 SFX, MP4/MOV/GIF/SRT/FCP7 XML export, MaewCut audio roundtrip, and built-in Ed25519-verified auto-updates.</em>
+        โปรแกรมตัดต่อวิดีโอหลายเลเยอร์บน Windows ทำงานในเครื่องเป็นหลัก เรนเดอร์พรีวิวการ์ดจอ DirectX 12 ลื่น 60 FPS พร้อมผู้ช่วย AI ครบทุกค่าย (Claude, Gemini, ChatGPT — แยกชัดระหว่างสั่งทำด้วย AI โดยตรงกับเครื่องมือออโต้ในแอป ORMBG/MODNet พร้อมประวัติแชตถาวร), ถอดซับคำบรรยาย 2 โหมดหลัก (ออฟไลน์ Whisper Large-v3-Turbo GPU + เลือกไฟล์ .bin จากคอม · AI ล้วน), 206 ฟอนต์ไทย/อังกฤษ, สติกเกอร์ &amp; เส้นสเปกตรัมเสียง 100 แบบ, เสียงเอฟเฟกต์ 56 เสียง, ส่งออก MP4/MOV/GIF/SRT/FCP7 XML เชื่อมส่งเสียงไป-กลับกับ <strong>MaewCut</strong> และอัปเดตในโปรแกรมได้อัตโนมัติ<br />
+        <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, honest multi-provider AI Assistant (Claude, Gemini, ChatGPT with strict Cloud-AI vs in-app routing &amp; durable chat history), Offline Whisper Large-v3-Turbo &amp; Pure AI subtitles, 206 fonts, 100 stickers &amp; audio-reactive spectrums, 56 SFX, MP4/MOV/GIF/SRT/FCP7 XML export, MaewCut audio roundtrip, and built-in Ed25519-verified auto-updates.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.0/GLee-Cut-1.0.0-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด GLee Cut 1.0.0 · Download GLee Cut 1.0.0" height="28" align="absmiddle" /></a>
-        &nbsp;<strong>โปรแกรม 1.0.0</strong>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.1/GLee-Cut-1.0.1-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด GLee Cut 1.0.1 · Download GLee Cut 1.0.1" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.0.1</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
-        &nbsp;·&nbsp;<code>225.84 MB</code>
+        &nbsp;·&nbsp;<code>225.91 MB</code>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/tag/gleecut-v1.0.0">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>57b7225193d7bdec258d368c42eba2fb9ed85a64366da5e8bfee11aa3fac458d</code>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/gleecut-v1.0.1">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>361fb9dc63b1ee917cad54fbd7cc3905281c51bc04a6b39e091518c0cdfc621f</code>
       </p>
       <p>
         อัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256) · ย้ายโปรเจกต์และการตั้งค่าเดิมจาก GLee Clip มาให้อัตโนมัติ<br />
@@ -185,7 +185,7 @@
       <details open>
         <summary><strong>ภาพหน้าจอ · Screenshot</strong></summary>
         <br />
-        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก GLee Cut 1.0.0" width="680" />
+        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก GLee Cut 1.0.1" width="680" />
       </details>
     </td>
   </tr>

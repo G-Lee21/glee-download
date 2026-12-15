@@ -1,20 +1,18 @@
 {
   "app": "gleecut",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-12-15",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "เปิดตัวแบรนด์เรือธงระดับสากล GLee Cut 1.0.0 พร้อมโลโก้แมวขาวตาฟ้าใหม่ และการ์ดเปิดแอป Native Win32 เด้งทันทีใน ~50 ms",
-      "หัวแผงผู้ช่วย AI สะอาดตา ลบแถบรกออกทั้งหมด พร้อมปลดล็อกความสามารถเต็มศักยภาพทุกค่าย AI (ลบพื้นหลังออโต้ทุกค่าย + OpenAI API แต่งภาพและลบพื้นหลังโปร่งใสด้วย gpt-image-1)",
-      "บันทึกประวัติแชต AI ถาวรลงดิสก์ไม่หายข้ามรอบเปิดปิดแอป และเลื่อนลงข้อความล่าสุดอัตโนมัติทุกครั้งที่เปิดหน้าต่างแชต",
-      "ย้ายโปรเจกต์ การตั้งค่า ฟอนต์ผู้ใช้ และคีย์ API จาก GLee Clip เดิมมาให้อัตโนมัติในครั้งแรกอย่างปลอดภัย"
+      "แยกคำสั่ง AI โดยตรงกับเครื่องมือออโต้ในแอปอย่างชัดเจน: หากสั่งทำด้วย AI จะเรียกโมเดล AI โดยตรงไม่แอบใช้เครื่องมือในแอปแทน และหากไม่ระบุจะใช้เครื่องมือออโต้ในแอป ORMBG/MODNet",
+      "ปรับหน้าถอดคำบรรยายและเมนูคลิกขวาให้กระชับ เหลือ 2 โหมดหลัก (ออฟไลน์ และ AI ล้วน) พร้อมคัดแสดงโมเดลแนะนำตัวดีที่สุด Whisper Large-v3-Turbo รุ่นเดียว (คงตัวติดเครื่อง Base และปุ่มเลือกไฟล์ .bin จากคอม)",
+      "ไม่คัดลอกเซสชันเข้าสู่ระบบเก่า (auth.bin) ข้ามแอปจากการย้ายข้อมูล GLee Clip"
     ],
     "en": [
-      "Flagship international rebrand to GLee Cut 1.0.0 with new white-cat icon and instant ~50 ms Native Win32 startup splash",
-      "Decluttered AI Assistant header and unlocked full capabilities across all AI providers (universal offline cutout + OpenAI API gpt-image-1 edit & transparent cutout)",
-      "Durable on-disk AI chat history across restarts with automatic scroll-to-bottom on every open",
-      "Automatic non-destructive migration of existing projects, settings, custom fonts, and saved API keys from GLee Clip"
+      "Strict Cloud-AI vs In-App cutout routing: explicit AI requests invoke Cloud AI directly without silently falling back to in-app tools; unspecified requests use fast free in-app ORMBG/MODNet",
+      "Streamlined Subtitles panel & context menu to 2 modes (Offline & Pure AI) with single recommended Whisper Large-v3-Turbo download while keeping built-in Base and custom PC .bin picker",
+      "Stopped cross-app migration of legacy auth.bin session files from GLee Clip"
     ]
   },
   "announcement": {
@@ -23,10 +21,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.0/GLee-Cut-1.0.0-Setup.exe",
-      "size": 236811592,
-      "sha256": "57b7225193d7bdec258d368c42eba2fb9ed85a64366da5e8bfee11aa3fac458d"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.1/GLee-Cut-1.0.1-Setup.exe",
+      "size": 236880964,
+      "sha256": "361fb9dc63b1ee917cad54fbd7cc3905281c51bc04a6b39e091518c0cdfc621f"
     }
   },
-  "sig": "dgWNFVE+wfiZyalgzXuEdYMCyi+dz4OroMLW1Ut8dl0idmLfUpmz7pnrVZz/STUcO4TYyL5TvdB+TLQ98CJiBg=="
+  "sig": "zBQjRRZGBnCJMCkuGAJSj6D5Z3v5YdJuPAqwgqs2cH7ztsk/qCJeIwNY54sX5TUqSPBoZbzpkAUhcAAAbRlHCg=="
 }
