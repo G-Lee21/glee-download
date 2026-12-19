@@ -34,7 +34,7 @@
       </p>
       <p>
         <a href="https://github.com/G-Lee21/glee-download/releases/tag/cut-v1.3.1">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>bf60f644c3fa8992d23c70b624b1256cf2ab27f98c6a79ac5b864ecd4418629f</code>
+        &nbsp;·&nbsp;SHA-256: <code>8c821e7fca0d8f575f4bbdc34a4ac9aa9275602ac93148477cbaaf67aa9e4cd7</code>
       </p>
       <p>
         ผู้ที่ลงรุ่นก่อน 1.2.8 ให้โหลดลงทับ 1 ครั้ง ต่อจากนั้นอัปเดตในโปรแกรมได้<br />

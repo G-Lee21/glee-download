@@ -24,9 +24,9 @@
   "files": {
     "win-setup": {
       "url": "https://github.com/G-Lee21/glee-download/releases/download/cut-v1.3.1/MaewCut-1.3.1-Setup.exe",
-      "size": 6973417,
-      "sha256": "bf60f644c3fa8992d23c70b624b1256cf2ab27f98c6a79ac5b864ecd4418629f"
+      "size": 6972645,
+      "sha256": "8c821e7fca0d8f575f4bbdc34a4ac9aa9275602ac93148477cbaaf67aa9e4cd7"
     }
   },
-  "sig": "voSuAcZcCneiHtA+UApjrKtGnctmGpicpNz8btrataFMktL14gF5UqsXJFWQ2iYv+LoGnIP3nngO2MxQLHYLBg=="
+  "sig": "fIeo+Rryv7h04XT4SxhgocJgITg0K/AGFsc8lY30pq5vNa06qQzTzgUNqc9rLgqEfYV3rVBTw4OVQtpAhji5BQ=="
 }
