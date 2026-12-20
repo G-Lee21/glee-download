@@ -90,7 +90,7 @@
 
 ---
 
-## 5. GLee Cut — โปรแกรม 1.0.4
+## 5. GLee Cut — โปรแกรม 1.0.1
 
 | ชิ้นส่วน | รุ่น | สัญญาอนุญาต | แบบ | ต้นทาง |
 |---|---|---|---|---|
@@ -99,8 +99,9 @@
 | FFmpeg ส่งออก (`ffmpeg-lgpl/`, BtbN LGPL Shared) | n9.0.2 | LGPL-3.0-or-later | แบ่งปันเฉพาะชิ้นส่วน (แยกไฟล์ ไม่แก้ไข) | https://ffmpeg.org/ · https://github.com/BtbN/FFmpeg-Builds |
 | Tauri / wgpu / cpal / memmap2 / windows-rs / image / resvg / ffmpeg-the-third / `aes-gcm` / `flate2` | ตาม `Cargo.lock` | MIT / Apache-2.0 / MPL-2.0 / WTFPL | ใช้ได้อิสระ / แบ่งปันเฉพาะชิ้นส่วน | https://github.com/tauri-apps/tauri · https://github.com/gfx-rs/wgpu · https://crates.io/ |
 | whisper.cpp Vulkan GPU (`whisper-cli.exe`, `whisper.dll`, `ggml*.dll`), Silero VAD (`v5.1.2`) & Whisper Models | Vulkan + CPU / v5.1.2 / Q5_0–Q5_1 | MIT | ใช้ได้อิสระ | https://github.com/ggml-org/whisper.cpp · https://github.com/snakers4/silero-vad · https://huggingface.co/ggerganov/whisper.cpp |
-| Microsoft ONNX Runtime DirectML (`onnxruntime.dll`), ORMBG (`ormbg_q8.onnx`) & MODNet (`modnet.onnx`) | 1.20.1 / Q8 / Portrait Matting | MIT / Apache-2.0 | ใช้ได้อิสระ | https://github.com/microsoft/onnxruntime · https://github.com/schirrmacher/ormbg · https://github.com/ZHKKKe/MODNet |
-| ฟอนต์ไทย/อังกฤษฝังในแอป (IBM Plex Sans Thai, Sarabun, Mali ฯลฯ) | 2026 | SIL OFL 1.1 / Apache-2.0 / Public Domain | ใช้ได้อิสระ | https://github.com/IBM/plex · https://github.com/cadsondemak |
+| Microsoft ONNX Runtime DirectML (`onnxruntime.dll`), ORMBG (`ormbg_q8.onnx`), MODNet (`modnet.onnx`) & UVR-MDX-NET (`UVR-MDX-NET-Inst_HQ_3.onnx` โหลดเมื่อใช้ครั้งแรก) | 1.20.1 / Q8 / Portrait Matting / MDX-Net | MIT / Apache-2.0 | ใช้ได้อิสระ | https://github.com/microsoft/onnxruntime · https://github.com/schirrmacher/ormbg · https://github.com/ZHKKKe/MODNet · https://github.com/Anjok07/ultimatevocalremovergui |
+| คลังเสียงเอฟเฟกต์จริง 160 เสียง (BigSoundBank) | 160 CC0 OGG | CC0-1.0 | สาธารณสมบัติ | https://bigsoundbank.com/ |
+| ฟอนต์ไทย/ลาว/อังกฤษฝังในแอป (IBM Plex Sans Thai, Sarabun, Mali, Noto Sans Lao ฯลฯ) | 2026 | SIL OFL 1.1 / Apache-2.0 / Public Domain | ใช้ได้อิสระ | https://github.com/IBM/plex · https://github.com/cadsondemak |
 | MinGW-w64 Runtime (`libstdc++-6.dll`, `libgcc_s_seh-1.dll`, `libwinpthread-1.dll`) | WinLibs GCC | GCC Runtime Library Exception 3.1 | ใช้ร่วมกับซอฟต์แวร์ได้ | https://www.mingw-w64.org/ |
 | Microsoft Edge WebView2 SDK (`WebView2Loader.dll`) | Microsoft SDK | Microsoft WebView2 Redistributable | แจกต่อได้ตามเงื่อนไข Microsoft | https://developer.microsoft.com/microsoft-edge/webview2/ |
 

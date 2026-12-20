@@ -162,18 +162,18 @@
     <td valign="top">
       <h3>GLee Cut</h3>
       <p>
-        โปรแกรมตัดต่อวิดีโอหลายเลเยอร์บน Windows ทำงานในเครื่องเป็นหลัก เรนเดอร์พรีวิวการ์ดจอ DirectX 12 ลื่น 60 FPS พร้อมผู้ช่วย AI ครบทุกค่าย (Claude, Gemini, ChatGPT — แยกชัดระหว่างสั่งทำด้วย AI โดยตรงกับเครื่องมือออโต้ในแอป ORMBG/MODNet พร้อมประวัติแชตถาวร), ถอดซับคำบรรยาย 2 โหมดหลัก (ออฟไลน์ Whisper Large-v3-Turbo GPU + เลือกไฟล์ .bin จากคอม · AI ล้วน), 206 ฟอนต์ไทย/อังกฤษ, สติกเกอร์ &amp; เส้นสเปกตรัมเสียง 100 แบบ, เสียงเอฟเฟกต์ 56 เสียง, ส่งออก MP4/MOV/GIF/SRT/FCP7 XML เชื่อมส่งเสียงไป-กลับกับ <strong>MaewCut</strong> และอัปเดตในโปรแกรมได้อัตโนมัติ<br />
-        <em>Offline-first multi-layer Windows video editor with smooth 60 FPS DirectX 12 GPU preview, honest multi-provider AI Assistant (Claude, Gemini, ChatGPT with strict Cloud-AI vs in-app routing &amp; durable chat history), Offline Whisper Large-v3-Turbo &amp; Pure AI subtitles, 206 fonts, 100 stickers &amp; audio-reactive spectrums, 56 SFX, MP4/MOV/GIF/SRT/FCP7 XML export, MaewCut audio roundtrip, and built-in Ed25519-verified auto-updates.</em>
+        โปรแกรมตัดต่อวิดีโอหลายเลเยอร์บน Windows ทำงานในเครื่องเป็นหลัก เปิดแอปไวด้วยโครงสร้าง <code>assets.pak</code> เรนเดอร์พรีวิวการ์ดจอ DirectX 12 ลื่น 60 FPS พร้อม 8 แม่แบบหน้าแรกเปลี่ยนไฟล์ได้จริงและบันทึก <strong>แม่แบบของฉัน</strong>, ระบบเชื่อมสื่ออัตโนมัติ (ย้ายแฟ้ม/เปลี่ยนชื่อ/เขียนทับ) และแจ้งเตือนไฟล์หายครบ 3 จุด, แยกเสียงพูด/ดนตรีออฟไลน์ GPU (<code>UVR-MDX-NET</code>), เครื่องมือตัดฉลาด (ตัดเงียบ+สลับซูม/หั่นตามช็อต/ตัดตามซับ/แทรก B-Roll), ผู้ช่วย AI (Claude, Gemini, ChatGPT), ฟอนต์ 202+ แบบ, สติกเกอร์ 250 แบบ &amp; สเปกตรัม FFT 32 แบบ, เอฟเฟกต์ 363 แบบ, การเปลี่ยนฉาก 120 แบบ, ฟิลเตอร์สี 120 แบบ, เสียงเอฟเฟกต์ CC0 160 เสียง, ส่งออก MP4/MOV/GIF/SRT/FCP7 XML เชื่อมส่งเสียงไป-กลับกับ <strong>MaewCut</strong> แบบไม่ทับต้นฉบับ และอัปเดตในโปรแกรมได้อัตโนมัติ<br />
+        <em>Offline-first multi-layer Windows video editor with fast cold-boot <code>assets.pak</code> architecture, smooth 60 FPS DirectX 12 GPU preview, 8 replaceable ready-to-use templates + My Templates, smart fast-fingerprint Auto-Relink (moved/renamed/overwritten) &amp; 3-zone Media Offline UX, offline GPU Vocal Separation (<code>UVR-MDX-NET</code>), Smart Cut tools, multi-provider AI Assistant (Claude, Gemini, ChatGPT), 202+ fonts, 250 stickers &amp; 32 FFT spectrums, 363 video effects, 120 GPU transitions, 120 color filters, 160 CC0 SFX, MP4/MOV/GIF/SRT/FCP7 XML export, non-destructive MaewCut audio roundtrip, and built-in Ed25519-verified auto-updates.</em>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.4/GLee-Cut-1.0.4-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด GLee Cut 1.0.4 · Download GLee Cut 1.0.4" height="28" align="absmiddle" /></a>
-        &nbsp;<strong>โปรแกรม 1.0.4</strong>
+        <a href="https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.1/GLee-Cut-1.0.1-Setup.exe"><img src="images/badge-download.svg" alt="ดาวน์โหลด GLee Cut โปรแกรม 1.0.1 · Download GLee Cut 1.0.1" height="28" align="absmiddle" /></a>
+        &nbsp;<strong>โปรแกรม 1.0.1</strong>
         &nbsp;<code>Windows 10 / 11 (64-bit)</code>
-        &nbsp;·&nbsp;<code>226.04 MB</code>
+        &nbsp;·&nbsp;<code>236.38 MB</code>
       </p>
       <p>
-        <a href="https://github.com/G-Lee21/glee-download/releases/tag/gleecut-v1.0.4">รายละเอียดรุ่น · Release notes</a>
-        &nbsp;·&nbsp;SHA-256: <code>d6c0ce7d6daac337b0fd1d3caf0370a769cefa8677f86a26306ab570639520ab</code>
+        <a href="https://github.com/G-Lee21/glee-download/releases/tag/gleecut-v1.0.1">รายละเอียดรุ่น · Release notes</a>
+        &nbsp;·&nbsp;SHA-256: <code>4509ccdc2e0c36f5a15b2257d960a7a529db4fceb4adde05f73cd3198dea3ddc</code>
       </p>
       <p>
         อัปเดตรุ่นใหม่จากในตัวโปรแกรมได้ทันที (ตรวจลายเซ็น Ed25519 + SHA-256) · ย้ายโปรเจกต์และการตั้งค่าเดิมจาก GLee Clip มาให้อัตโนมัติ<br />
@@ -182,7 +182,7 @@
       <details open>
         <summary><strong>ภาพหน้าจอ · Screenshot</strong></summary>
         <br />
-        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก GLee Cut 1.0.4" width="680" />
+        <img src="images/screen-glee-clip.png" alt="หน้าจอหลัก GLee Cut 1.0.1" width="680" />
       </details>
     </td>
   </tr>
