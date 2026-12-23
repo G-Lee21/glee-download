@@ -1,18 +1,20 @@
 {
   "app": "gleecut",
-  "version": "1.0.1",
-  "date": "2026-12-19",
+  "version": "1.0.4",
+  "date": "2026-12-23",
   "min_auto": "1.0.0",
   "notes": {
     "th": [
-      "ระบบเชื่อมสื่ออัตโนมัติอัจฉริยะ (Fast Fingerprint <1ms) รองรับย้ายแฟ้ม ย้าย+เปลี่ยนชื่อ เขียนทับไฟล์เดิม และเชื่อมไฟล์อื่นในโฟลเดอร์เดียวกันยกชุด พร้อมการ์ดเตือนไฟล์หายครบ 3 จุด (จอพรีวิว แผงสื่อ ไทม์ไลน์)",
-      "ยกเครื่อง 8 การ์ดหน้าแรกเป็นแม่แบบพร้อมใช้ที่เปลี่ยนไฟล์ของคุณได้ในคลิกเดียวผ่านแถบแม่แบบพร้อมใช้ (คงเอฟเฟกต์ สเปกตรัม FFT ฟิลเตอร์ และข้อความเดิมครบ) พร้อมระบบบันทึกและเรียกใช้ แม่แบบของฉัน",
-      "แยกเสียงพูด/ดนตรีออฟไลน์บน DirectML GPU (UVR-MDX-NET), เครื่องมือตัดฉลาด (ตัดเงียบ+สลับซูม หั่นตามช็อต ตัด/เก็บตามซับ แทรก B-Roll), คลื่นเสียงพร้อมเส้นปรับระดับเสียงและ Fade สด, ส่งแก้เสียงไป MaewCut ไม่ทับต้นฉบับ และป้องกันการแกะระดับ 1 + เปิดแอปไว"
+      "แม่แบบตัวหนังสือเคลื่อนไหวสวยขึ้นทั้งชุด และเพิ่มใหม่ 30 แบบ (รวม 180) เข้าและออกทีละตัว ทีละคำ หรือทีละบรรทัด พอดีจอทุกแนว และตัดบรรทัดตามคำไทย",
+      "พรีวิวตอบไวขึ้นตอนใส่แม่แบบ พิมพ์แก้ข้อความ และเปิดโปรเจกต์ที่มีคำบรรยายมาก เปลี่ยนฟอนต์แล้วจอไม่ค้าง",
+      "เข้าสู่ระบบผู้ช่วย AI ได้ครบ Claude, Gemini และ ChatGPT รายการโมเดลเป็นปัจจุบัน และ % โควตาอัปเดตเองตามการใช้งานจริง",
+      "แก้บั๊ก 193 จุดตั้งแต่ 1.0.1 ทั้งไฟล์งาน ไทม์ไลน์ คลิปแบบรวม การส่งออก ซับ และภาษาอังกฤษ"
     ],
     "en": [
-      "Smart Fast-Fingerprint Auto-Relink (<1ms) automatically recovers moved, moved+renamed, and overwritten media files with folder-wide sibling relinking and 3-zone Media Offline UI (Preview, Library, Timeline)",
-      "Upgraded all 8 Home showcase cards into playable, 1-click replaceable templates with Template Slot Bar (preserving effects, FFT spectrums, filters & text) plus Save/Reuse My Templates",
-      "Offline DirectML GPU Vocal Separation (UVR-MDX-NET), Smart Cut tools, live timeline waveform volume/fade controls, non-destructive MaewCut audio roundtrip, fast assets.pak startup & Level-1 binary hardening"
+      "Text templates move better, with 30 new ones (180 in total): text enters and leaves by letter, word or line, fits every screen shape, and breaks lines between Thai words",
+      "The preview responds faster when you add a template, type, or open a project with many captions, and changing a font no longer freezes the screen",
+      "Sign in to Claude, Gemini and ChatGPT, with current model lists and quota percentages that update by themselves",
+      "193 bugs fixed since 1.0.1 in project files, the timeline, compound clips, export, captions and the English interface"
     ]
   },
   "announcement": {
@@ -21,10 +23,10 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.1/GLee-Cut-1.0.1-Setup.exe",
-      "size": 247860204,
-      "sha256": "4509ccdc2e0c36f5a15b2257d960a7a529db4fceb4adde05f73cd3198dea3ddc"
+      "url": "https://github.com/G-Lee21/glee-download/releases/download/gleecut-v1.0.4/GLee-Cut-1.0.4-Setup.exe",
+      "size": 248189904,
+      "sha256": "1555961614d1fa341a9d18266c7fd4216beab5bb8a9559fe26cf5dc7965a58eb"
     }
   },
-  "sig": "lYN47C2mgergVqUIE9MkBPvfRN55vTZ5ZR3Iicab74Ov5YX5iSARrZNt9uZ65h2+6peRUqhXJYmHNMwU2s30Dw=="
+  "sig": "DPyLVwihgFXwsvm4ZggU8jFJNkMFRqJHiq5yqYjz1uxmz9tmQtjiUexhck+TlYsuFnRdMw/4z/naIhaHGgyYBw=="
 }
